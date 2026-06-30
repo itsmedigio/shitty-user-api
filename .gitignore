@@ -2,8 +2,9 @@
 __pycache__/
 *.py[codz]
 *$py.class
-
+venv
 # C extensions
+venv/
 *.so
 
 # Distribution / packaging
@@ -216,3 +217,4 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+users.db
